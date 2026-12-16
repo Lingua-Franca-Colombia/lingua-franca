@@ -10,6 +10,9 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://lingua-franca.vercel.app/" />
 
+    <!-- Google Search Console (Reemplaza el valor de content cuando lo generes) -->
+    <meta name="google-site-verification" content="PEGA_AQUI_TU_CODIGO_DE_VERIFICACION" />
+
     <!-- Favicons compatible with Desktop, Android (Firefox/Chrome) & iOS/iPadOS -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="180x180" href="/apple-touch-icon.png" />
@@ -35,6 +38,15 @@
     <link data-trunk rel="copy-file" href="public/sitemap.xml" />
     <link data-trunk rel="rust" data-wasm-opt="z" />
 
+    <!-- Google Analytics 4 / Google Tag (Reemplaza G-XXXXXXXXXX por tu ID real) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
     <!-- JSON-LD Schema.org -->
     <script type="application/ld+json">
       {
@@ -49,5 +61,21 @@
       }
     </script>
   </head>
-  <body class="bg-[#0B0A14] text-slate-100 antialiased selection:bg-[#5818E8] selection:text-white"></body>
+  <body class="bg-[#0B0A14] text-slate-100 antialiased selection:bg-[#5818E8] selection:text-white">
+    <noscript>
+      <section>
+        <h1>Lingua Franca | Idiomas • Desarrollo Web • Back-Office Logístico</h1>
+        <p>
+          Clases de idiomas 100% virtuales (Inglés, Español, Francés y Alemán),
+          Desarrollo Web a medida y Soporte Back-Office Logístico bilingüe.
+        </p>
+        <ul>
+          <li>Idiomas: Preparación TOEFL, IELTS, DELF, Goethe y fluidez conversacional.</li>
+          <li>Ingeniería Web: Aplicaciones de alto rendimiento, landing pages y sistemas a medida.</li>
+          <li>Back-Office Logístico: Gestión operativa de carga, TMS, facturación y soporte bilingüe.</li>
+        </ul>
+        <p>WhatsApp: +57 350 427 2851 • Bogotá, Colombia • Atención Remota Global</p>
+      </section>
+    </noscript>
+  </body>
 </html>
