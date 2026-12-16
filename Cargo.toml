@@ -1,0 +1,25 @@
+[package]
+name = "lingua-franca-wasm"
+version = "2.3.0"
+edition = "2021"
+
+[dependencies]
+leptos = { version = "0.6", features = ["csr"] }
+web-sys = { version = "0.3", features = [
+  "Document",
+  "Element",
+  "HtmlElement",
+  "Window",
+  "Navigator",
+  "Performance"
+] }
+urlencoding = "2.1"
+
+[build-dependencies]
+syn = { version = "2", features = ["visit-mut"] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
