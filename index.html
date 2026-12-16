@@ -44,17 +44,14 @@
     <link data-trunk rel="copy-file" href="public/favicon.svg" />
     <link data-trunk rel="copy-file" href="public/apple-touch-icon.png" />
     <link data-trunk rel="copy-file" href="public/og-image.png" />
+    <link data-trunk rel="copy-file" href="public/gtm-init.js" />
     <link data-trunk rel="copy-file" href="public/robots.txt" />
     <link data-trunk rel="copy-file" href="public/sitemap.xml" />
     <link data-trunk rel="rust" data-wasm-opt="z" />
 
-    <!-- Google Tag (Analytics 4 & Google Ads) -->
+    <!-- Google Tag (Analytics 4 & Google Ads - sin script inline) -->
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5HFVLNVG"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
+    <script src="/gtm-init.js"></script>
 
     <!-- JSON-LD Schema.org -->
     <script type="application/ld+json">
